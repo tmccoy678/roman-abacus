@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or formal result, please cite it using the metadata below."
+title: "Roman Abacus: Exact incidence and tensor carriers on the dodecahedral form"
+type: software
+authors:
+  - family-names: "Westfall-McCoy"
+    given-names: "Taylor"
+repository-code: "https://github.com/tmccoy678/roman-abacus"
+license: "Apache-2.0"
+version: "0.1.0"
+date-released: "2026-12-20"
+abstract: >-
+  A MATLAB-generated and Lean-checked incidence carrier derived from the
+  antipodal quotient of a regular dodecahedron, with six registers, ten
+  triple-state readings, fifteen couplings, and an exact rational decoder;
+  together with an exact six-axis reconstruction of symmetric 3 x 3 tensors
+  and a checked composition of the two carriers.
